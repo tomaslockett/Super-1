@@ -70,5 +70,14 @@ namespace DAL
             }
         }
 
+        //USE FinalDAS;
+        //GO
+
+        //INSERT INTO PRODUCTO(ID_PRODUCTO, NOMBRE, PRECIO) VALUES
+        //(1, 'Leche Entera 1L', 1500.00),
+        //(2, 'Fideos Tallarines 500g', 1200.00),
+        //(3, 'Aceite Girasol 900ml', 2400.00),
+        //(4, 'Yerba Mate 1kg', 4200.00);
+
     }
 }

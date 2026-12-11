@@ -18,10 +18,18 @@ namespace BLL
         }
         public void Alta(Cliente cliente)
         {
+            if (string.IsNullOrWhiteSpace(cliente.Nombre))
+            {
+                throw new Exception("El nombre no puede estar vacío.");
+            }
             DAL.Alta(cliente);
         }
         public void Modificar(Cliente cliente)
         {
+            if (string.IsNullOrWhiteSpace(cliente.Nombre))
+            {
+                throw new Exception("El nombre no puede estar vacío.");
+            }
             DAL.Modificar(cliente);
         }
         public void Baja(int id)

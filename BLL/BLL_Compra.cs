@@ -1,10 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using BE;
 using DAL;
-using BE;
+using System;
+using System.Collections.Generic;
 
 namespace BLL
 {
@@ -18,6 +15,10 @@ namespace BLL
         }
         public void Alta(Compra compra)
         {
+            if (compra.Cantidad <= 0)
+            {
+                throw new Exception("La cantidad debe ser mayor a 0.");
+            }
             DAL.Alta(compra);
         }
     }
