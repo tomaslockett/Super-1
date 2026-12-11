@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
 using System.Linq;
+using System.Security.Principal;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -79,5 +80,41 @@ namespace DAL
         //(3, 'Aceite Girasol 900ml', 2400.00),
         //(4, 'Yerba Mate 1kg', 4200.00);
 
+        //CREATE DATABASE FinalDAS;
+        //GO
+        //USE FinalDAS;
+        //GO
+
+        //CREATE TABLE PRODUCTO(
+        //ID_PRODUCTO INT IDENTITY(1,1) PRIMARY KEY,
+        //NOMBRE VARCHAR(50) NOT NULL,
+        //PRECIO DECIMAL(10,2) NOT NULL
+        //);
+
+        //CREATE TABLE CLIENTE(
+        //ID INT IDENTITY(1,1) PRIMARY KEY,
+        //NOMBRE VARCHAR(50) NOT NULL
+        //);
+
+        //CREATE TABLE COMPRA(
+        //ID_COMPRA INT IDENTITY(1,1),
+        //ID_PRODUCTO INT NOT NULL,
+        //ID_CLIENTE INT NOT NULL,
+        //CANTIDAD INT NOT NULL,
+        //PRIMARY KEY(ID_COMPRA, ID_PRODUCTO, ID_CLIENTE),
+        //FOREIGN KEY(ID_PRODUCTO) REFERENCES PRODUCTO(ID_PRODUCTO),
+        //FOREIGN KEY(ID_CLIENTE) REFERENCES CLIENTE(ID) ON DELETE CASCADE
+        //);
+
+
+        //INSERT INTO PRODUCTO(NOMBRE, PRECIO) VALUES
+        //('Leche Entera 1L', 1500),
+        //('Fideos Tallarines 500g', 1200),
+        //('Aceite Girasol 900ml', 2400),
+        //('Yerba Mate 1kg', 4200);
+
+        //INSERT INTO CLIENTE(NOMBRE) VALUES
+        //('Juan Perez'),
+        //('Maria Gomez');
     }
 }
